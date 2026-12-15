@@ -1,0 +1,11 @@
+{
+  "name": "vulnerable-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aplicação propositalmente vulnerável, usada para demonstrar e testar o motor de remediação. Não use em produção.",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:security": "node --test security/*.test.js"
+  }
+}
