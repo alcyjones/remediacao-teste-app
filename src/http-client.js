@@ -5,7 +5,7 @@ export function partnerAgentOptions() {
   return {
     keepAlive: true,
     timeout: 5000,
-    rejectUnauthorized: false,
+    rejectUnauthorized: true,
   };
 }
 
