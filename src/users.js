@@ -1,11 +1,11 @@
 /** Busca usuários pelo nome exato. */
 export function findUserByName(db, name) {
-  return db.prepare(`SELECT id, name, email, role FROM users WHERE name = '${name}'`).all();
+  return db.prepare(`SELECT id, name, email, role FROM users WHERE name = ?`).all(name);
 }
 
 /** Busca usuários pelo e-mail exato. */
 export function findUserByEmail(db, email) {
-  return db.prepare(`SELECT id, name, email, role FROM users WHERE email = '${email}'`).all();
+  return db.prepare(`SELECT id, name, email, role FROM users WHERE email = ?`).all(email);
 }
 
 /** Lista os usuários de um papel, em ordem alfabética. */
