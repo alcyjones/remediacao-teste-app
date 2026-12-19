@@ -16,3 +16,5 @@ node --test security/*.test.js    # demonstração das falhas
 ```
 
 Os pull requests abertos neste repositório são gerados pela ferramenta e existem só para validação: cada um traz a saída do teste antes e depois do patch.
+
+O PR 9 serve para validar a reverificação: depois que ele foi aberto, esta nota entrou na `main` para a base andar, e a execução seguinte da ferramenta conferiu a correção de novo sobre a base nova.
